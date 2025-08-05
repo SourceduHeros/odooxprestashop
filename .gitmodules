@@ -2,3 +2,8 @@
 	path = OCA/product-attribute
 	url = git@github.com:OCA/product-attribute.git
 	branch = 18.0
+
+[submodule "prestapyt/prestapyt"]
+	path = prestapyt/prestapyt
+	url = git@github.com:prestapyt/prestapyt.git
+	branch = master
