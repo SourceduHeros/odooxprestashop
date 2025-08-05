@@ -7,3 +7,8 @@
 	path = prestapyt/prestapyt
 	url = git@github.com:prestapyt/prestapyt.git
 	branch = master
+
+[submodule "OCA/connector-prestashop"]
+	path = OCA/connector-prestashop
+	url = git@github.com:OCA/connector-prestashop.git
+	branch = 18.0
